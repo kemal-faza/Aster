@@ -134,10 +134,9 @@ run. Do not read this release as “L2 PASS”.
 ## Legacy WPF baseline
 
 `src/DynamicIsland` is the earlier WPF implementation. It targets
-`net8.0-windows` and still contains the full old feature set (camera, shelf,
+`net10.0-windows` and still contains the full old feature set (camera, shelf,
 focus, water, lyrics, overlays, mascot). It is not part of the portable
-release. The repository-pinned .NET 10 SDK is the SDK authority; the WPF
-project still targets .NET 8 and may require the .NET 8 targeting pack.
+release. It builds with the repository-pinned .NET 10 SDK.
 
 ```powershell
 dotnet build src/DynamicIsland/DynamicIsland.csproj -c Debug

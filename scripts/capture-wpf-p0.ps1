@@ -49,8 +49,8 @@ if ([string]::IsNullOrWhiteSpace($OutDir)) {
 }
 if ([string]::IsNullOrWhiteSpace($ExePath)) {
     $candidates = @(
-        (Join-Path $root "src\DynamicIsland\bin\Release\net8.0-windows10.0.19041.0\Aster.exe"),
-        (Join-Path $root "src\DynamicIsland\bin\Release\net8.0-windows10.0.19041.0\win-x64\Aster.exe"),
+        (Join-Path $root "src\DynamicIsland\bin\Release\net10.0-windows10.0.19041.0\Aster.exe"),
+        (Join-Path $root "src\DynamicIsland\bin\Release\net10.0-windows10.0.19041.0\win-x64\Aster.exe"),
         (Join-Path $root "dist\Aster.exe")
     )
     $ExePath = $candidates | Where-Object { Test-Path $_ } | Select-Object -First 1
